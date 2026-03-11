@@ -1,0 +1,101 @@
+/* Page layout */
+body{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Container Card */
+.container{
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    text-align: left;
+    max-width: 850px; /* increased width */
+    margin: auto;
+}
+
+/* Title */
+h3{
+    color: #4b3ca7;
+    font-weight: 700;
+    font-size: 28px; /* larger title */
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Labels */
+form label{
+    font-weight: 600;
+    margin-top: 15px;
+    display: block;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Input fields */
+input, select{
+    width: 100%;
+    padding: 12px; /* larger inputs */
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Button */
+.btn{
+    background: linear-gradient(135deg, #ff7a18, #ffb347);
+    color: white;
+    border: none;
+    padding: 14px 40px; /* bigger button */
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Table */
+table{
+    width: 100%;
+    background: #ffffff;
+    border-collapse: collapse;
+    margin-top: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Table header */
+th{
+    background-color: #4b3ca7;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 14px;
+}
+
+/* Table cells */
+td{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* Header layout */
+.header-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
